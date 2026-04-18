@@ -1,0 +1,187 @@
+
+--- 2026-04-17T18:14:41.786217 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\panel_develop\detect_gui
+sys.path:
+  B:\panel_develop\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T19:57:17.751485 GUI START ---
+python: B:\panel_develop\detect_gui\.venv\Scripts\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\panel_develop\detect_gui
+sys.path:
+  B:\panel_develop\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  B:\panel_develop\detect_gui\.venv
+  B:\panel_develop\detect_gui\.venv\Lib\site-packages
+PATH env start
+B:\panel_develop\detect_gui\.venv\Lib\site-packages\PyQt5\Qt5\bin;B:\panel_develop\detect_gui\.venv\Scripts;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T19:59:21.837576 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T20:01:11.342622 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T20:04:44.886092 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T20:07:26.736309 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T20:09:13.688682 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T20:12:12.280023 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T20:13:34.271369 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end
+
+--- 2026-04-17T20:19:22.021684 GUI START ---
+python: S:\python\python.exe
+platform: Windows-10-10.0.26200-SP0
+cwd: B:\python\ai\detect_gui
+sys.path:
+  B:\python\ai\detect_gui
+  S:\python\python311.zip
+  S:\python\DLLs
+  S:\python\Lib
+  S:\python
+  S:\python\Lib\site-packages
+  __editable__.ultralytics-8.3.230.finder.__path_hook__
+  S:\python\Lib\site-packages\win32
+  S:\python\Lib\site-packages\win32\lib
+  S:\python\Lib\site-packages\Pythonwin
+PATH env start
+S:\python\Lib\site-packages\PyQt5\Qt5\bin;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;S:\实验室\网站\Microsoft VS Code;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;S:\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2024.3.2\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;O:\软件\新建文件夹\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;O:\软件\新建文件夹\WinNT\Bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;c:\Users\86183\.vscode\extensions\stmicroelectronics.stm32cube-ide-core-1.1.0\resources\binaries\win32\x86_64;c:/Users/86183/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.43.0/resources/cube-cmake/win32;O:\软件\flutter\bin\;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\86183\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6\libnvvp;;C:\Windows\System32;C:\Program Files\dotnet\;C:\WINDOWS\System32;C:\WINDOWS;C:\WINDOWS\System32\Wben;C:\WINDOWS\System32\WindowsPowerShell\v1.0;B:\tex\strawberry\c\bin;B:\tex\strawberry\perl\site\bin;B:\tex\strawberry\perl\bin;C:\Program Files (x86)\NVIDIA C;C:\Users\86183\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\86183\AppData\Local\Android\Sdk\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin;S:\python;S:\python\Scripts;S:\实验室\网站\Microsoft VS Code\bin;C:\Program Files\nodejs;C:\Users\86183\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\Users\86183\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+PATH env end

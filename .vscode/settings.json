@@ -1,0 +1,64 @@
+{
+    "python.defaultInterpreterPath": "S:\\Python\\python.exe",
+    "python.analysis.indexing": true,
+    "python.analysis.autoSearchPaths": true,
+    "terminal.integrated.env.windows": {
+        "PATH": "S:\\Python;${env:PATH}",
+        "PYTHONHOME": "S:\\Python"
+    }
+}
+{
+    "lua_analyzer.codeLinting.ignoreGlobal": ";Achievement;Animation;Archive;Array;Audio;Camera;Character;Chat;Creature;Currency;CustomItem;CustomProperty;Damage;Element;Engine;Events;FakeCharacter;FuncElement;Guide;Inventory;Log;LogicElement;MiscService;Music;Particle;PhysicsElement;PlayInteractive;Rank;Setting;Share;Shop;Skill;SkyBox;Story;System;Task;Team;TimerManager;TriggerBox;UI;UMath;Voice;AICharacter;IAA;Navigation",
+    "Lua.diagnostics.globals": [
+        "Achievement",
+        "Animation",
+        "Archive",
+        "Array",
+        "Audio",
+        "Camera",
+        "Character",
+        "Chat",
+        "Creature",
+        "Currency",
+        "CustomItem",
+        "CustomProperty",
+        "Damage",
+        "Element",
+        "Engine",
+        "Events",
+        "FakeCharacter",
+        "FuncElement",
+        "Guide",
+        "Inventory",
+        "Log",
+        "LogicElement",
+        "MiscService",
+        "Music",
+        "Particle",
+        "PhysicsElement",
+        "PlayInteractive",
+        "Rank",
+        "Setting",
+        "Share",
+        "Shop",
+        "Skill",
+        "SkyBox",
+        "Story",
+        "System",
+        "Task",
+        "Team",
+        "TimerManager",
+        "TriggerBox",
+        "UI",
+        "UMath",
+        "Voice",
+        "AICharacter",
+        "IAA",
+        "Navigation"
+    ],
+    "emmylua.workspace.library": [
+        "c:/Users/86183/.vscode/extensions/dreamhelper.dream-helper-1.4.7/res/lib"
+    ],
+    "python.defaultInterpreterPath": "S:/python/python.exe",
+    "python.terminal.activateEnvironment": false
+}
